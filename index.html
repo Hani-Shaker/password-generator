@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Password Generator</title>
+</head>
+<body>
+    <div class="pass w-full h-dvh flex justify-center items-center">
+        <div class="pass-cont flex flex-col bg-gray-800 text-blue-100 w-90 h-110 p-5 gap-5">
+            <h2 class="text-center font-bold">Password Generator</h2>
+            <input type="number" min="1" placeholder="Enter Max Numbers For password" class="border p-2 rounded-2xl">
+            <select class="text-emerald-500 border p-2 selection">
+                <option value="disabled" selected disabled>Select Option</option>
+                <option value="Only Numbers">Only Numbers</option>
+                <option value="Numbers And Litters Only">Numbers and Litters</option>
+                <option value="Litters And Symbols Only">Litters and Symbols</option>
+                <option value="Numbers And Symbols Only">Numbers and Symbols</option>
+                <option value="Numbers And Litters And Symbols">Numbers and Litters And Symbols</option>
+            </select>
+            <select class="text-emerald-500 border p-2 selection-2">
+                <option value="Uppercase and Lowercase">Uppercase and Lowercase</option>
+                <option value="Only Uppercase">Only Uppercase</option>
+                <option value="Only Lowercase">Only Lowercase</option>
+            </select>
+            <button type="button" class="cursor-pointer bg-emerald-500 p-3" id="generate">Generate</button>
+            <p class="password">password: <span id="password"></span></p>
+            <button onclick="copyText()" class="bg-green-600 w-25 ml-auto mr-auto p-3 hover:bg-green-700 hover:cursor-pointer">Copy</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
